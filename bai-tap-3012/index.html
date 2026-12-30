@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Prompt Chép-Một-Chạm · Bài tập buổi 30/12</title>
+<style>
+body{margin:0;font:16px/1.55 system-ui,sans-serif;background:#f4f6fa;color:#0B1F3A}
+header{background:#0B1F3A;color:#fff;padding:22px 16px}header h1{margin:0;font-size:1.35rem}header p{margin:6px 0 0;opacity:.85}
+.strip{height:6px;background:linear-gradient(90deg,#0B1F3A 25%,#00C2FF 25% 50%,#00D68F 50% 75%,#FF6B1A 75%)}
+main{max-width:720px;margin:auto;padding:12px}
+section{background:#fff;border-radius:12px;padding:16px;margin:14px 0;box-shadow:0 1px 4px #0b1f3a1a}h2{margin:0 0 4px;font-size:1.1rem}
+pre{white-space:pre-wrap;word-wrap:break-word;background:#f4f6fa;border-left:4px solid #FF6B1A;padding:12px;font:15px/1.55 system-ui,sans-serif}
+button{width:100%;padding:14px;border:0;border-radius:10px;background:#FF6B1A;color:#0B1F3A;font-weight:700;font-size:1rem;cursor:pointer}
+footer{text-align:center;padding:16px;font-size:.85rem}
+</style></head><body>
+<header><h1>Prompt Chép-Một-Chạm</h1><p>Bài tập buổi 30/12 · Ứng dụng AI xây dựng thương hiệu · Thanhs × IATC × ALM</p></header><div class="strip"></div>
+<main><p>Bấm <b>Chép prompt</b>, mở ChatGPT hoặc Gemini, dán vào ô chat rồi trả lời từng câu AI hỏi.</p>
+<section id="cau2"><h2>Câu 2 · Vẽ logo</h2><p>Xong thì tải logo về (PNG) để nộp vào Form.</p><pre id="p-cau2">Bạn là chuyên gia thiết kế thương hiệu. Trước khi vẽ, hãy hỏi tôi từng câu một: tên thương hiệu, sản phẩm chính, khách hàng mục tiêu, giá trị lớn nhất tôi mang lại cho khách, màu muốn tránh.
+Sau đó tóm tắt định vị trong 1 câu và đề xuất MỘT ý tưởng chủ đạo cho logo. Chờ tôi đồng ý.
+Khi tôi đồng ý, vẽ 2 phương án logo: phẳng, tối giản, tối đa 2 màu, tên thương hiệu đúng chính tả và đủ dấu, nền trong suốt, file PNG.</pre><button data-t="p-cau2">Chép prompt</button></section>
+<section id="cau3"><h2>Câu 3 · Câu chuyện logo</h2><p>Đính kèm logo trước khi gửi prompt. Lưu kết quả thành PDF để nộp.</p><pre id="p-cau3">Tôi gửi kèm logo của tôi. Hãy hỏi tôi: khách hàng mục tiêu là ai, họ đang gặp khó gì, tôi giúp họ điều gì.
+Sau đó viết câu chuyện logo 3–4 câu bằng tiếng Việt: giải thích ý tưởng và màu sắc, nói về giá trị cho khách hàng trước, mong muốn của tôi sau. Không bịa số liệu, giải thưởng hay lịch sử.
+Trình bày thành 1 trang A4 gồm tên thương hiệu, logo, câu chuyện, để tôi lưu thành PDF.</pre><button data-t="p-cau3">Chép prompt</button></section>
+</main><footer>hcm@iatcvn.com · 038 997 3818 · #KeepRising</footer>
+<script>
+document.querySelectorAll('button[data-t]').forEach(function(b){b.onclick=function(){
+var el=document.getElementById(b.dataset.t);
+function ok(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép prompt'},2000)}
+function fb(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);
+var d=false;try{d=document.execCommand('copy')}catch(e){}if(d)ok();else b.textContent='Đã bôi đen, hãy bấm giữ để chép'}
+if(navigator.clipboard)navigator.clipboard.writeText(el.textContent).then(ok,fb);else fb();
+}});
+</script></body></html>
